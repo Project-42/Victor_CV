@@ -11,13 +11,26 @@ Proven expertise in orchestrating scalable, zero-downtime solutions using Ansibl
 Adept at driving **Agile infrastructure projects**, including complex **Oracle Cloud@Customer** from 11g to 19c and 23ai as well as automated patching strategies. Strong technical foundation in **Oracle RAC, Exadata, and Data Guard**, blending deep database reliability with modern engineering practices.
 <br><br>
 ## 🛠️ CORE SKILLS
-▪ **Oracle Technologies:** Oracle Database, Oracle Exadata, Oracle GoldenGate, Oracle Data Guard, Real Application Clusters (RAC), Zero Downtime Migration (ZDM), Application Continuity (AC/TAC), Maximum Availability Architecture (MAA), OEM
+▪ **Service Management & Governance:** ITSM Principles and Best Practice, SLA and Performance Monitoring, Managed Service Provider Liaison, Operational Runbooks, Incident Escalation, RCA, Operational Readiness
 
-▪ **Others:** Ansible, Bash Scripting, Linux Administration
+
+▪ **Oracle and Cloud Technologies:** Oracle Database, Oracle Exadata, Oracle GoldenGate, Oracle Data Guard, Real Application Clusters (RAC), Zero Downtime Migration (ZDM), Application Continuity (AC/TAC), Maximum Availability Architecture (MAA), OEM
+
+
+▪ **Automation & Tooling:** ITSM Ticketing & Reporting, Ansible, Linux Administration, Bash Scripting
+
 
 ## 💼 EXPERIENCE
+**Senior Oracle Database Engineer (Migration & Governance)** <br>
+**@ TSB Bank (ea Change)** | Remote | _Oct 2026 - Present_
+
+▪ Provide technical governance and architectural oversight for Oracle database migration and data integration workstreams supporting TSB Bank’s transition into the Santander Group.
+
+▪ Enforce Oracle best practices, regulatory compliance, and operational readiness criteria throughout the integration lifecycle.
+
+
 **Oracle Database Administrator at Engineering Team** <br>
-**@ Deutsche Bank (AMS)** | Remote | _Apr 2026 - Present_
+**@ Deutsche Bank (AMS)** | Remote | _Apr 2026 - Oct 2026_
 
 Rejoined the Database Engineering Team to drive advanced infrastructure automation,
 cloud scaling, and database lifecycle management
