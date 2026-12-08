@@ -18,7 +18,7 @@ Adept at driving **Agile infrastructure projects**, including complex **Oracle C
 
 
 ▪ **Automation & Tooling:** ITSM Ticketing & Reporting, Ansible, Linux Administration, Bash Scripting
-
+<br><br>
 
 ## 💼 EXPERIENCE
 **Senior Oracle Database Engineer (Migration & Governance)** <br>
@@ -27,7 +27,7 @@ Adept at driving **Agile infrastructure projects**, including complex **Oracle C
 ▪ Provide technical governance and architectural oversight for Oracle database migration and data integration workstreams supporting TSB Bank’s transition into the Santander Group.
 
 ▪ Enforce Oracle best practices, regulatory compliance, and operational readiness criteria throughout the integration lifecycle.
-
+<br><br>
 
 **Oracle Database Administrator at Engineering Team** <br>
 **@ Deutsche Bank (AMS)** | Remote | _Apr 2026 - Oct 2026_
@@ -35,6 +35,7 @@ Adept at driving **Agile infrastructure projects**, including complex **Oracle C
 Rejoined the Database Engineering Team to drive advanced infrastructure automation,
 cloud scaling, and database lifecycle management
 
+<br><br>
 **Oracle Database Administrator at Engineering Team** <br>
 **@ Deutsche Bank (avato consulting)** | Remote | _Aug 2021 - Dec 2025_
 
